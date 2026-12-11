@@ -1,0 +1,11 @@
+{
+  "version": "1.0.2",
+  "tag": "android-v1.0.2",
+  "assetName": "legado-box-android-v1.0.2.apk",
+  "assetSize": 5299535,
+  "sha256": "27a06e77569d4d9de60ca51b75ddd6bdd20f51a8eececd92083e5dee05e7ddd0",
+  "downloadUrl": "https://github.com/legadobox/releases/releases/download/android-v1.0.2/legado-box-android-v1.0.2.apk",
+  "releasePageUrl": "https://github.com/legadobox/releases/releases/tag/android-v1.0.2",
+  "publishedAt": "2026-12-11T13:34:36Z",
+  "releaseNotes": "- **安卓端在线检查更新**：更新中心新增「LegadoBox 安卓端」卡片，支持自动检测新版本、查看更新日志并一键下载安装，无在线 Kindle 时也可随时检查\n- **更新中心排版优化**：精简卡片顶栏，多台 Kindle 的全选操作移至设备列表上方，多设备下更清爽整齐\n- **书架模式交互更顺手**：书架布局下单击 Kindle 直接进入设备页，长按展开 3D 外观预览"
+}
