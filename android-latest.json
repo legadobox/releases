@@ -1,11 +1,11 @@
 {
-  "version": "1.0.2",
-  "tag": "android-v1.0.2",
-  "assetName": "legado-box-android-v1.0.2.apk",
-  "assetSize": 5299535,
-  "sha256": "27a06e77569d4d9de60ca51b75ddd6bdd20f51a8eececd92083e5dee05e7ddd0",
-  "downloadUrl": "https://github.com/legadobox/releases/releases/download/android-v1.0.2/legado-box-android-v1.0.2.apk",
-  "releasePageUrl": "https://github.com/legadobox/releases/releases/tag/android-v1.0.2",
-  "publishedAt": "2026-12-11T13:34:36Z",
-  "releaseNotes": "- **安卓端在线检查更新**：更新中心新增「LegadoBox 安卓端」卡片，支持自动检测新版本、查看更新日志并一键下载安装，无在线 Kindle 时也可随时检查\n- **更新中心排版优化**：精简卡片顶栏，多台 Kindle 的全选操作移至设备列表上方，多设备下更清爽整齐\n- **书架模式交互更顺手**：书架布局下单击 Kindle 直接进入设备页，长按展开 3D 外观预览"
+  "version": "1.0.3",
+  "tag": "android-v1.0.3",
+  "assetName": "legado-box-android-v1.0.3.apk",
+  "assetSize": 5312247,
+  "sha256": "f73665648c4dd7aa9a53d961c50e37bedcb37b6bcd48d7fa06fac91f676e144b",
+  "downloadUrl": "https://github.com/legadobox/releases/releases/download/android-v1.0.3/legado-box-android-v1.0.3.apk",
+  "releasePageUrl": "https://github.com/legadobox/releases/releases/tag/android-v1.0.3",
+  "publishedAt": "2026-12-12T05:35:41Z",
+  "releaseNotes": "- **3D 外观建模全面细化**：还原各代 Kindle 真机比例、正面边框宽度与背部细节，区分 Voyage 折纸棱面、Oasis 楔形握把与竖排标识、新款青春版（2026）平背及侧边电源键，无封面时改为柔和的墨水屏纸质灰息屏效果\n- **书架模式交互更顺手**：书架网格下点按设备图直接看纯展示 3D 外观，点按下方名称/状态文字直接进入设备，长按呼出更多菜单\n- **设备列表卡片更清爽**：列表模式下小卡片点击展开为大卡后再显示进入按钮，并将「默认启动」更名为「默认设备」"
 }
