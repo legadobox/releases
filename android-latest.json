@@ -1,11 +1,11 @@
 {
-  "version": "1.0.3",
-  "tag": "android-v1.0.3",
-  "assetName": "legado-box-android-v1.0.3.apk",
-  "assetSize": 5312247,
-  "sha256": "f73665648c4dd7aa9a53d961c50e37bedcb37b6bcd48d7fa06fac91f676e144b",
-  "downloadUrl": "https://github.com/legadobox/releases/releases/download/android-v1.0.3/legado-box-android-v1.0.3.apk",
-  "releasePageUrl": "https://github.com/legadobox/releases/releases/tag/android-v1.0.3",
-  "publishedAt": "2026-12-12T05:35:41Z",
-  "releaseNotes": "- **3D 外观建模全面细化**：还原各代 Kindle 真机比例、正面边框宽度与背部细节，区分 Voyage 折纸棱面、Oasis 楔形握把与竖排标识、新款青春版（2026）平背及侧边电源键，无封面时改为柔和的墨水屏纸质灰息屏效果\n- **书架模式交互更顺手**：书架网格下点按设备图直接看纯展示 3D 外观，点按下方名称/状态文字直接进入设备，长按呼出更多菜单\n- **设备列表卡片更清爽**：列表模式下小卡片点击展开为大卡后再显示进入按钮，并将「默认启动」更名为「默认设备」"
+  "version": "1.0.4",
+  "tag": "android-v1.0.4",
+  "assetName": "legado-box-android-v1.0.4.apk",
+  "assetSize": 5314475,
+  "sha256": "6add8a6d9ebb42a654f1e619769afc37e99fb9babc370bfc5d7dd0b6e0fd2e1c",
+  "downloadUrl": "https://github.com/legadobox/releases/releases/download/android-v1.0.4/legado-box-android-v1.0.4.apk",
+  "releasePageUrl": "https://github.com/legadobox/releases/releases/tag/android-v1.0.4",
+  "publishedAt": "2026-12-12T08:46:40Z",
+  "releaseNotes": "- **3D 预览退场更顺滑**：修复 3D 模型缩回卡片时小图轻微抖动的问题\n- **2024 款 Kindle 外观更还原**：优化顶部边框宽度、圆角弧度、背面四边曲面过渡、背面笑脸位置大小与底部接口比例\n- **更新中心全新简化**：合并重复的设备列表，支持顶栏一键检查、安卓端单行内联更新与 Kindle 端行内进度反馈"
 }
