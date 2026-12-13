@@ -1,11 +1,11 @@
 {
-  "version": "1.0.6",
-  "tag": "android-v1.0.6",
-  "assetName": "legado-box-android-v1.0.6.apk",
-  "assetSize": 5321119,
-  "sha256": "8d3c29ba1110d6324332aac709b0dc35d9b3aa4f117fd0176ff3844119aa0946",
-  "downloadUrl": "https://github.com/legadobox/releases/releases/download/android-v1.0.6/legado-box-android-v1.0.6.apk",
-  "releasePageUrl": "https://github.com/legadobox/releases/releases/tag/android-v1.0.6",
-  "publishedAt": "2026-12-13T06:36:25Z",
-  "releaseNotes": "- **新增开源阅读一键在线安装与更新**：更新中心现可直接检测开源阅读最新版本，支持单台及多台 Kindle 一键在线安装与升级，并保留本地安装包兜底\n- **优化更新中心检测体验**：每次打开更新中心时主动检查最新版本，实时同步安卓端、LegadoBox 与开源阅读的更新状态"
+  "version": "1.1.0",
+  "tag": "android-v1.1.0",
+  "assetName": "legado-box-android-v1.1.0.apk",
+  "assetSize": 5360607,
+  "sha256": "ec60ee61d3a06db93836fde2b510ff7f12acb2c5c8fc089dfbb1116b546941c6",
+  "downloadUrl": "https://github.com/legadobox/releases/releases/download/android-v1.1.0/legado-box-android-v1.1.0.apk",
+  "releasePageUrl": "https://github.com/legadobox/releases/releases/tag/android-v1.1.0",
+  "publishedAt": "2026-12-13T12:07:04Z",
+  "releaseNotes": "- **新增手机遥控 Kindle 翻页**：可在顶部打开遥控页点按大卡片或使用手机音量键翻页，支持在多台 Kindle 间快速切换，并可为每台设备独立微调点击位置与震动反馈\n- **完善数据线安装体验**：增强数据线直连 Kindle 拷贝安装包时的目录校验，并补充安装后的安全弹出提示与入口说明"
 }
