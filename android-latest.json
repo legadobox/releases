@@ -1,11 +1,11 @@
 {
-  "version": "1.0.5",
-  "tag": "android-v1.0.5",
-  "assetName": "legado-box-android-v1.0.5.apk",
-  "assetSize": 5316375,
-  "sha256": "80c3ff8b6de29a2e647e936830b6868322d1ff5d1691b9ffa2ba95ba86959d73",
-  "downloadUrl": "https://github.com/legadobox/releases/releases/download/android-v1.0.5/legado-box-android-v1.0.5.apk",
-  "releasePageUrl": "https://github.com/legadobox/releases/releases/tag/android-v1.0.5",
-  "publishedAt": "2026-12-13T03:39:36Z",
-  "releaseNotes": "- **新增国内高速更新通道**：安卓伴侣自更新与 Kindle 端安装包在线下载均优先走国内直连通道，失败时自动回退原有 GitHub 与加速源，国内更新更快更稳"
+  "version": "1.0.6",
+  "tag": "android-v1.0.6",
+  "assetName": "legado-box-android-v1.0.6.apk",
+  "assetSize": 5321119,
+  "sha256": "8d3c29ba1110d6324332aac709b0dc35d9b3aa4f117fd0176ff3844119aa0946",
+  "downloadUrl": "https://github.com/legadobox/releases/releases/download/android-v1.0.6/legado-box-android-v1.0.6.apk",
+  "releasePageUrl": "https://github.com/legadobox/releases/releases/tag/android-v1.0.6",
+  "publishedAt": "2026-12-13T06:36:25Z",
+  "releaseNotes": "- **新增开源阅读一键在线安装与更新**：更新中心现可直接检测开源阅读最新版本，支持单台及多台 Kindle 一键在线安装与升级，并保留本地安装包兜底\n- **优化更新中心检测体验**：每次打开更新中心时主动检查最新版本，实时同步安卓端、LegadoBox 与开源阅读的更新状态"
 }
