@@ -1,11 +1,11 @@
 {
-  "version": "1.1.0",
-  "tag": "android-v1.1.0",
-  "assetName": "legado-box-android-v1.1.0.apk",
-  "assetSize": 5360607,
-  "sha256": "ec60ee61d3a06db93836fde2b510ff7f12acb2c5c8fc089dfbb1116b546941c6",
-  "downloadUrl": "https://github.com/legadobox/releases/releases/download/android-v1.1.0/legado-box-android-v1.1.0.apk",
-  "releasePageUrl": "https://github.com/legadobox/releases/releases/tag/android-v1.1.0",
-  "publishedAt": "2026-12-13T12:07:04Z",
-  "releaseNotes": "- **新增手机遥控 Kindle 翻页**：可在顶部打开遥控页点按大卡片或使用手机音量键翻页，支持在多台 Kindle 间快速切换，并可为每台设备独立微调点击位置与震动反馈\n- **完善数据线安装体验**：增强数据线直连 Kindle 拷贝安装包时的目录校验，并补充安装后的安全弹出提示与入口说明"
+  "version": "1.1.1",
+  "tag": "android-v1.1.1",
+  "assetName": "legado-box-android-v1.1.1.apk",
+  "assetSize": 5368007,
+  "sha256": "9de368fb389fa738bd278ae44123b5ba4cbe83aae31a9b34e3247a6efb5f24ea",
+  "downloadUrl": "https://github.com/legadobox/releases/releases/download/android-v1.1.1/legado-box-android-v1.1.1.apk",
+  "releasePageUrl": "https://github.com/legadobox/releases/releases/tag/android-v1.1.1",
+  "publishedAt": "2026-12-13T15:42:16Z",
+  "releaseNotes": "- **优化息屏翻页稳定性**：改进锁屏后台音量键接管与保活机制，解决手机息屏放置一会儿后翻页失灵的问题\n- **优化无障碍受限引导**：按手机品牌提示「允许受限设置」和无障碍开关的具体位置，去设置页未开启返回后会自动接应下一步操作\n- **修复部分手机应用内更新无法安装**：增强安装包完整性校验并改用更稳定的系统安装方式，损坏缓存会自动清理重试，授权「安装未知应用」返回后可自动继续安装\n- **优化设备在线状态检测**：适当放宽局域网刷新超时，在 Kindle 短暂高负载时自动做轻量探活，避免设备误显示离线"
 }
