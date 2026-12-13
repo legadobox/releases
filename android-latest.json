@@ -1,11 +1,11 @@
 {
-  "version": "1.0.4",
-  "tag": "android-v1.0.4",
-  "assetName": "legado-box-android-v1.0.4.apk",
-  "assetSize": 5314475,
-  "sha256": "6add8a6d9ebb42a654f1e619769afc37e99fb9babc370bfc5d7dd0b6e0fd2e1c",
-  "downloadUrl": "https://github.com/legadobox/releases/releases/download/android-v1.0.4/legado-box-android-v1.0.4.apk",
-  "releasePageUrl": "https://github.com/legadobox/releases/releases/tag/android-v1.0.4",
-  "publishedAt": "2026-12-12T08:46:40Z",
-  "releaseNotes": "- **3D 预览退场更顺滑**：修复 3D 模型缩回卡片时小图轻微抖动的问题\n- **2024 款 Kindle 外观更还原**：优化顶部边框宽度、圆角弧度、背面四边曲面过渡、背面笑脸位置大小与底部接口比例\n- **更新中心全新简化**：合并重复的设备列表，支持顶栏一键检查、安卓端单行内联更新与 Kindle 端行内进度反馈"
+  "version": "1.0.5",
+  "tag": "android-v1.0.5",
+  "assetName": "legado-box-android-v1.0.5.apk",
+  "assetSize": 5316375,
+  "sha256": "80c3ff8b6de29a2e647e936830b6868322d1ff5d1691b9ffa2ba95ba86959d73",
+  "downloadUrl": "https://github.com/legadobox/releases/releases/download/android-v1.0.5/legado-box-android-v1.0.5.apk",
+  "releasePageUrl": "https://github.com/legadobox/releases/releases/tag/android-v1.0.5",
+  "publishedAt": "2026-12-13T03:39:36Z",
+  "releaseNotes": "- **新增国内高速更新通道**：安卓伴侣自更新与 Kindle 端安装包在线下载均优先走国内直连通道，失败时自动回退原有 GitHub 与加速源，国内更新更快更稳"
 }
