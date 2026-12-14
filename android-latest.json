@@ -1,11 +1,11 @@
 {
-  "version": "1.1.1",
-  "tag": "android-v1.1.1",
-  "assetName": "legado-box-android-v1.1.1.apk",
-  "assetSize": 5368007,
-  "sha256": "9de368fb389fa738bd278ae44123b5ba4cbe83aae31a9b34e3247a6efb5f24ea",
-  "downloadUrl": "https://github.com/legadobox/releases/releases/download/android-v1.1.1/legado-box-android-v1.1.1.apk",
-  "releasePageUrl": "https://github.com/legadobox/releases/releases/tag/android-v1.1.1",
-  "publishedAt": "2026-12-13T15:42:16Z",
-  "releaseNotes": "- **优化息屏翻页稳定性**：改进锁屏后台音量键接管与保活机制，解决手机息屏放置一会儿后翻页失灵的问题\n- **优化无障碍受限引导**：按手机品牌提示「允许受限设置」和无障碍开关的具体位置，去设置页未开启返回后会自动接应下一步操作\n- **修复部分手机应用内更新无法安装**：增强安装包完整性校验并改用更稳定的系统安装方式，损坏缓存会自动清理重试，授权「安装未知应用」返回后可自动继续安装\n- **优化设备在线状态检测**：适当放宽局域网刷新超时，在 Kindle 短暂高负载时自动做轻量探活，避免设备误显示离线"
+  "version": "1.2.0",
+  "tag": "android-v1.2.0",
+  "assetName": "legado-box-android-v1.2.0.apk",
+  "assetSize": 5395343,
+  "sha256": "4ef53f4703f01564d5e4871a90b61674f635cbe6fc4141dc2241e85fad6c66e6",
+  "downloadUrl": "https://github.com/legadobox/releases/releases/download/android-v1.2.0/legado-box-android-v1.2.0.apk",
+  "releasePageUrl": "https://github.com/legadobox/releases/releases/tag/android-v1.2.0",
+  "publishedAt": "2026-12-14T09:26:20Z",
+  "releaseNotes": "- **新增原生 Kindle Click 遥控**。在遥控页选择「蓝牙」，在 Kindle 上配对「Kindle Click」后，无需保持 Wi-Fi 连接即可翻页、调节亮度和发送休眠指令。\n- **新增亮度和休眠快捷操作**。点遥控页的「−」「＋」调节亮度，长按「下一页」让 Kindle 休眠。\n- **黑屏触控支持双指调光**。双指上滑调亮、下滑调暗，单指轻点翻到下一页、上滑返回上一页。\n- **简化配对与换机**。配对时显示 120 秒倒计时，超时可直接重试，点顶部设备栏可重新连接或更换 Kindle。切换 Wi-Fi 和蓝牙时保留息屏翻页设置和空闲计时。\n- **改进多设备识别**。当不同 Kindle 先后使用同一网络地址时，减少误报在线或连错设备的情况。\n\n蓝牙功能目前以 KT6 为主要测试机型，其他机型的兼容性仍待验证。"
 }
