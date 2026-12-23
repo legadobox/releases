@@ -1,11 +1,11 @@
 {
-  "version": "2.1.1",
-  "tag": "android-v2.1.1",
-  "assetName": "legado-box-android-v2.1.1.apk",
-  "assetSize": 7333997,
-  "sha256": "f669e7fccc75e74b71ba64f94a84d3b10d43a36b6f1b065cebef5193c259b978",
-  "downloadUrl": "https://github.com/legadobox/releases/releases/download/android-v2.1.1/legado-box-android-v2.1.1.apk",
-  "releasePageUrl": "https://github.com/legadobox/releases/releases/tag/android-v2.1.1",
-  "publishedAt": "2026-12-23T02:52:54Z",
-  "releaseNotes": "- **修复 TXT 只能读到开头的问题**。没有章节目录的 TXT 现在可以按分段继续翻页和跳转。上次同步位置超出分段范围时会提示，避免误跳到书末。\n- **阅读入口兼容性**。修复部分旧版系统 WebView 上首页底部导航偏移、点「阅读」无法切换和书架封面显示异常的问题。\n- **修复图片脚注排版**。阅读 EPUB 时，带编号或脚注标记的注释图标随正文字号缩放，与编号一起显示在行内，点按可查看注释。"
+  "version": "2.1.2",
+  "tag": "android-v2.1.2",
+  "assetName": "legado-box-android-v2.1.2.apk",
+  "assetSize": 7340593,
+  "sha256": "d3853a3aad9b59553f63c0945e2e95deaac69a89dd36ab7c2936b603b1db0432",
+  "downloadUrl": "https://github.com/legadobox/releases/releases/download/android-v2.1.2/legado-box-android-v2.1.2.apk",
+  "releasePageUrl": "https://github.com/legadobox/releases/releases/tag/android-v2.1.2",
+  "publishedAt": "2026-12-23T04:11:40Z",
+  "releaseNotes": "- **自定义背景仿真翻页**。纸背沿用背景纹理，上下栏和正文光影连贯，加载期间仍可翻页。优化再次打开背景图设置的响应，移除阅读菜单边缘的渐变遮罩。\n- **改善本机应用更新安装**。若下载后没有弹出确认页，可在更新中心点「安装」直接打开系统安装器。允许安装未知应用后会自动继续。\n- **修复阅读目录缺章**。阅读同一正文文件包含多个章节的 EPUB 时，目录可显示书内的各个章节，点击可跳到对应位置。适用于由 MOBI 转换且保留了完整目录的书籍。\n- **上下边距独立调节**。阅读页「排版」中的上边距和下边距可分别调节，上限从 40 提高到 120。升级后两侧沿用原设置，屏幕高度不足时会自动缩小留白，为正文保留空间。"
 }
