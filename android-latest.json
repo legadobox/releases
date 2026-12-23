@@ -1,11 +1,11 @@
 {
-  "version": "2.1.0",
-  "tag": "android-v2.1.0",
-  "assetName": "legado-box-android-v2.1.0.apk",
-  "assetSize": 7331885,
-  "sha256": "dc8e0dea8d9b7ec5363e7aa34f607e20b5e3fd236cc9e191bbd9f722a2793dc8",
-  "downloadUrl": "https://github.com/legadobox/releases/releases/download/android-v2.1.0/legado-box-android-v2.1.0.apk",
-  "releasePageUrl": "https://github.com/legadobox/releases/releases/tag/android-v2.1.0",
-  "publishedAt": "2026-12-22T05:37:24Z",
-  "releaseNotes": "- **横屏双开页阅读**。阅读页可单独设置屏幕方向，横屏时可选单页或双开页。旋转屏幕保留阅读位置，退出横屏时书架不再拉伸。\n- **按页添加书签**。在正文页下拉即可添加或取消右上角的红色书签，也可关闭这个手势。点「目录 → 书签」可跳回原处，书签支持通过局域网和 WebDAV 双向同步。旧版章节书签首次打开书籍时会定位到章首。\n- **自定义阅读背景和边距**。可选纯黑配色、「远山」背景或相册图片，还能调节背景的不透明度和模糊程度。正文会避开顶部摄像头，也可手动调整上下边距。\n- **修复 TXT 乱码和目录误关**。修复部分 TXT 正文和搜索结果乱码、截字的问题。在章节列表中向下滚动时，目录不再意外关闭。\n- **更容易重新连接 Kindle**。切换热点或设备响应较慢时，下拉刷新更容易找到已保存的设备。连接失败时可查看具体原因，离线时仍能打开已保存的设备页面。\n- **批量缓存遇到异常时保留队列**。读取书籍信息失败后会自动重试，持续失败时暂停队列。遇到不兼容的旧版 Kindle 端时会提示升级。\n- **更新中心可离线查看历史日志**。在「本机应用」中可切换版本查看更新内容。手机桌面图标名称简化为「LegadoBox」。"
+  "version": "2.1.1",
+  "tag": "android-v2.1.1",
+  "assetName": "legado-box-android-v2.1.1.apk",
+  "assetSize": 7333997,
+  "sha256": "f669e7fccc75e74b71ba64f94a84d3b10d43a36b6f1b065cebef5193c259b978",
+  "downloadUrl": "https://github.com/legadobox/releases/releases/download/android-v2.1.1/legado-box-android-v2.1.1.apk",
+  "releasePageUrl": "https://github.com/legadobox/releases/releases/tag/android-v2.1.1",
+  "publishedAt": "2026-12-23T02:52:54Z",
+  "releaseNotes": "- **修复 TXT 只能读到开头的问题**。没有章节目录的 TXT 现在可以按分段继续翻页和跳转。上次同步位置超出分段范围时会提示，避免误跳到书末。\n- **阅读入口兼容性**。修复部分旧版系统 WebView 上首页底部导航偏移、点「阅读」无法切换和书架封面显示异常的问题。\n- **修复图片脚注排版**。阅读 EPUB 时，带编号或脚注标记的注释图标随正文字号缩放，与编号一起显示在行内，点按可查看注释。"
 }
