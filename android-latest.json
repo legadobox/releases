@@ -1,11 +1,11 @@
 {
-  "version": "2.1.4",
-  "tag": "android-v2.1.4",
-  "assetName": "legado-box-android-v2.1.4.apk",
-  "assetSize": 7391499,
-  "sha256": "4ef3a7626be6e45016c89b1176f7f1c07bcff80b763f53cd94419fe3a8b18044",
-  "downloadUrl": "https://github.com/legadobox/releases/releases/download/android-v2.1.4/legado-box-android-v2.1.4.apk",
-  "releasePageUrl": "https://github.com/legadobox/releases/releases/tag/android-v2.1.4",
-  "publishedAt": "2026-12-25T08:16:10Z",
-  "releaseNotes": "- **书架支持混合多选**。已缓存的书排在前面。点「多选」或长按封面，可同时选中已缓存和未缓存的书，分别批量删除手机缓存或下载原书。\n- **新增 WebDAV 云端书库**。点「阅读」页右上角的云朵，可在手机上直接配置 WebDAV，搜索、批量下载或删除云端原书。删除云端原书会保留手机缓存、Kindle 原书和阅读记录。\n- **下拉书架同步阅读记录**。可在云端书库查看待同步的书，逐本或全部重试。修复了退出阅读时重复同步，以及同一条划线因位置差异导致同步失败的问题。\n- **自动识别 TXT 章节**。缺少目录时，可根据正文标题生成目录。重新连接 Kindle 后优先恢复原目录，并按原文重新定位阅读进度、书签和批注。"
+  "version": "2.2.0",
+  "tag": "android-v2.2.0",
+  "assetName": "legado-box-android-v2.2.0.apk",
+  "assetSize": 6395349,
+  "sha256": "6984a43fb9a6ca82b7d508c8c5581513313df27fcbcf59de1fbe55f898541864",
+  "downloadUrl": "https://github.com/legadobox/releases/releases/download/android-v2.2.0/legado-box-android-v2.2.0.apk",
+  "releasePageUrl": "https://github.com/legadobox/releases/releases/tag/android-v2.2.0",
+  "publishedAt": "2026-12-28T10:37:16Z",
+  "releaseNotes": "- **精简阅读同步方式**。移除阅读中的 WebDAV 配置、云端书库与双通道同步，仅保留与 Kindle 直连下载原书及同步阅读进度、划线笔记和阅读时长。\n- **全面同步毛玻璃视觉与极简底栏**。阅读页底栏、原生设备页与更新中心全面同步无描边毛玻璃胶囊、浮岛弹窗（Android 12+ 支持背景模糊）及极简细线图标；离线设备页精简顶部冗余元素，并同步全站柔光氛围底、找书书源改版、柔彩设备图标与圆形波纹深浅色切换。\n- **统一设备与阅读页下拉刷新动效**。设备页、阅读页与离线页下拉刷新统一为固定顶栏、无胶囊六款小 Kindle 造型配色轮换与轻晃动效，刷新完成时在墨水屏亮出绿底对勾。\n- **支持单条书摘卡片一键系统分享**。在手机版生成单条书摘图片后，可直接调起系统分享面板发送至微信等应用。\n- **修复离线跨年统计与彩色封面自愈**。修复离线页与设备卡片跨日、跨年后的日期推进、年度统计及过期今日时长未清零问题；手机已缓存的灰度 EPUB 封面可自动从本地原书恢复彩色封面。"
 }
